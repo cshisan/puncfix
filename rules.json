@@ -1,0 +1,6920 @@
+{
+  "functions": {
+    "?GetConversionMode@ProcessorContext@ChxIME@@UEBAJPEAK@Z": [
+      {
+        "bytes": [
+          69,
+          51,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          68,
+          137,
+          2
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          65,
+          139,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          68,
+          56,
+          65,
+          48
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          117,
+          0
+        ],
+        "reference": "local:21"
+      },
+      {
+        "bytes": [
+          65,
+          141,
+          64,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          137,
+          2
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          68,
+          56,
+          65,
+          50
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:33"
+      },
+      {
+        "bytes": [
+          15,
+          186,
+          232,
+          7
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          137,
+          2
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          68,
+          56,
+          65,
+          49
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          117,
+          0
+        ],
+        "reference": "local:43"
+      },
+      {
+        "bytes": [
+          51,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          195
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          131,
+          200,
+          8
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          137,
+          2
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:39"
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      }
+    ],
+    "?GetConversionModeCompliantSymbol@SymbolPicker@ChxIME@@UEAAJGPEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N@Z": [
+      {
+        "bytes": [
+          72,
+          137,
+          92,
+          36,
+          16
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          137,
+          108,
+          36,
+          24
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          137,
+          116,
+          36,
+          32
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          87
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          65,
+          86
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          65,
+          87
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          131,
+          236,
+          48
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          73,
+          131,
+          120,
+          24,
+          8
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          65,
+          138,
+          233
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          73,
+          139,
+          216
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          183,
+          250
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          241
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          114,
+          0
+        ],
+        "reference": "local:48"
+      },
+      {
+        "bytes": [
+          73,
+          139,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:51"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          195
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          69,
+          51,
+          255
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          77,
+          137,
+          120,
+          16
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          102,
+          68,
+          137,
+          56
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          73,
+          8
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          128,
+          128,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:_guard_dispatch_icall$thunk"
+      },
+      {
+        "bytes": [
+          68,
+          139,
+          240
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          64,
+          132,
+          237
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:94"
+      },
+      {
+        "bytes": [
+          65,
+          138,
+          239
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:119"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          78,
+          8
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          128,
+          136,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:_guard_dispatch_icall$thunk"
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          64,
+          15,
+          148,
+          197
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          183,
+          207
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?IsWCharAlphaNum@KeyRangeChecker@@SAHG@Z|?IsWCharAlphaNum@KeyRangeChecker@ChtIME@@SAHG@Z"
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:252"
+      },
+      {
+        "bytes": [
+          69,
+          133,
+          246
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          117,
+          0
+        ],
+        "reference": "local:207"
+      },
+      {
+        "bytes": [
+          65,
+          141,
+          86,
+          97
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          183,
+          207
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          69,
+          141,
+          70,
+          122
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?IsWCharInRange@KeyRangeChecker@@SAHGGG@Z|?IsWCharInRange@KeyRangeChecker@ChtIME@@SAHGGG@Z"
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          117,
+          0
+        ],
+        "reference": "local:188"
+      },
+      {
+        "bytes": [
+          141,
+          80,
+          65
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          69,
+          141,
+          70,
+          90
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?IsWCharInRange@KeyRangeChecker@@SAHGGG@Z|?IsWCharInRange@KeyRangeChecker@ChtIME@@SAHGGG@Z"
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          117,
+          0
+        ],
+        "reference": "local:188"
+      },
+      {
+        "bytes": [
+          141,
+          80,
+          48
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          69,
+          141,
+          70,
+          57
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?IsWCharInRange@KeyRangeChecker@@SAHGGG@Z|?IsWCharInRange@KeyRangeChecker@ChtIME@@SAHGGG@Z"
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:207"
+      },
+      {
+        "bytes": [
+          184,
+          32,
+          1,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          183,
+          215
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          102,
+          43,
+          208
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          203
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?push_back@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAXG@Z"
+      },
+      {
+        "bytes": [
+          76,
+          57,
+          123,
+          16
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          117,
+          0
+        ],
+        "reference": "local:224"
+      },
+      {
+        "bytes": [
+          15,
+          183,
+          215
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          203
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?push_back@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAXG@Z"
+      },
+      {
+        "bytes": [
+          51,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          92,
+          36,
+          88
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          108,
+          36,
+          96
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          116,
+          36,
+          104
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          131,
+          196,
+          48
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          65,
+          95
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          65,
+          94
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          95
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          195
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          69,
+          133,
+          246
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          117,
+          0
+        ],
+        "reference": "local:284"
+      },
+      {
+        "bytes": [
+          64,
+          132,
+          237
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "data:7e796f085b073aea93764f3f99f5c95d29b57ba9a2892b8cae9fc6a78b310ec9"
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          21,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "data:8caf24aae38e122c7e1020aee62918974ffea5796e5b0689788c993a3fd5ff82"
+      },
+      {
+        "bytes": [
+          72,
+          15,
+          69,
+          208
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          69,
+          141,
+          70,
+          33
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:302"
+      },
+      {
+        "bytes": [
+          64,
+          132,
+          237
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:213"
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          21,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "data:df1d70b00d3cc0ad314e0f2b590d153c707bdf48d6cb8176652917f1110c9724"
+      },
+      {
+        "bytes": [
+          65,
+          184,
+          32,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          68,
+          15,
+          183,
+          207
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          137,
+          92,
+          36,
+          32
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?GetSymbolFromList@SymbolPicker@ChxIME@@IEBAJPEBUSymbolShape@2@IGPEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z"
+      },
+      {
+        "bytes": [
+          68,
+          139,
+          240
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          121,
+          0
+        ],
+        "reference": "local:353"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          76,
+          36,
+          72
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          76,
+          141,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:??_C@_0FB@HGGKGCFL@mincore?2textinput?2dev?2tsf3chsim@"
+      },
+      {
+        "bytes": [
+          68,
+          139,
+          200
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          186,
+          27,
+          1,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"
+      },
+      {
+        "bytes": [
+          65,
+          139,
+          198
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:226"
+      },
+      {
+        "bytes": [
+          64,
+          132,
+          237
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          132,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:224"
+      },
+      {
+        "bytes": [
+          102,
+          131,
+          255,
+          39
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          117,
+          0
+        ],
+        "reference": "local:434"
+      },
+      {
+        "bytes": [
+          68,
+          56,
+          126,
+          16
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:391"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          83,
+          16
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          203
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          255,
+          202
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?erase@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_K@Z"
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:419"
+      },
+      {
+        "bytes": [
+          72,
+          131,
+          123,
+          24,
+          8
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          114,
+          0
+        ],
+        "reference": "local:403"
+      },
+      {
+        "bytes": [
+          76,
+          139,
+          3
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:406"
+      },
+      {
+        "bytes": [
+          76,
+          139,
+          195
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          84,
+          36,
+          80
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          203
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?erase@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA?AV?$_String_iterator@V?$_String_val@U?$_Simple_types@G@std@@@std@@@2@V?$_String_const_iterator@V?$_String_val@U?$_Simple_types@G@std@@@std@@@2@@Z"
+      },
+      {
+        "bytes": [
+          68,
+          56,
+          126,
+          16
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          148,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          136,
+          70,
+          16
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          233,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:224"
+      },
+      {
+        "bytes": [
+          102,
+          131,
+          255,
+          34
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          133,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:224"
+      },
+      {
+        "bytes": [
+          68,
+          56,
+          126,
+          17
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:467"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          83,
+          16
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          203
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          255,
+          202
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?erase@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_K@Z"
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:495"
+      },
+      {
+        "bytes": [
+          72,
+          131,
+          123,
+          24,
+          8
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          114,
+          0
+        ],
+        "reference": "local:479"
+      },
+      {
+        "bytes": [
+          76,
+          139,
+          3
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:482"
+      },
+      {
+        "bytes": [
+          76,
+          139,
+          195
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          84,
+          36,
+          80
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          203
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?erase@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA?AV?$_String_iterator@V?$_String_val@U?$_Simple_types@G@std@@@std@@@2@V?$_String_const_iterator@V?$_String_val@U?$_Simple_types@G@std@@@std@@@2@@Z"
+      },
+      {
+        "bytes": [
+          68,
+          56,
+          126,
+          17
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          148,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          136,
+          70,
+          17
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          233,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:224"
+      }
+    ],
+    "?GetConversionModeCompliantSymbolString@SymbolPicker@ChxIME@@QEAAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@IPEAV34@PEAI_N@Z": [
+      {
+        "bytes": [
+          72,
+          137,
+          92,
+          36,
+          24
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          85
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          86
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          87
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          65,
+          84
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          65,
+          85
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          65,
+          86
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          65,
+          87
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          236
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          131,
+          236,
+          96
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:__security_cookie"
+      },
+      {
+        "bytes": [
+          72,
+          51,
+          196
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          137,
+          69,
+          248
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          73,
+          139,
+          249
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          69,
+          139,
+          232
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          76,
+          139,
+          226
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          209
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          137,
+          77,
+          208
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          76,
+          139,
+          125,
+          96
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          69,
+          51,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          69,
+          139,
+          240
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          199,
+          69,
+          240,
+          7,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          76,
+          137,
+          69,
+          232
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          102,
+          68,
+          137,
+          69,
+          216
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          77,
+          56
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          77,
+          133,
+          201
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          117,
+          0
+        ],
+        "reference": "local:113"
+      },
+      {
+        "bytes": [
+          65,
+          185,
+          87,
+          0,
+          7,
+          128
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          76,
+          141,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:??_C@_0FB@HGGKGCFL@mincore?2textinput?2dev?2tsf3chsim@"
+      },
+      {
+        "bytes": [
+          186,
+          85,
+          1,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z|?_FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          73,
+          131,
+          121,
+          24,
+          8
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          114,
+          0
+        ],
+        "reference": "local:125"
+      },
+      {
+        "bytes": [
+          73,
+          139,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:128"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          199
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          77,
+          137,
+          65,
+          16
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          73,
+          139,
+          240
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          102,
+          68,
+          137,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          73,
+          59,
+          116,
+          36,
+          16
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          131,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:298"
+      },
+      {
+        "bytes": [
+          76,
+          59,
+          238
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          117,
+          0
+        ],
+        "reference": "local:159"
+      },
+      {
+        "bytes": [
+          68,
+          139,
+          119,
+          16
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          2
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          88,
+          8
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          214
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          73,
+          139,
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:??A?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEBAAEBG_K@Z"
+      },
+      {
+        "bytes": [
+          68,
+          138,
+          77,
+          104
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          76,
+          141,
+          69,
+          216
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          183,
+          16
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          77,
+          208
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          195
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:_guard_dispatch_icall$thunk"
+      },
+      {
+        "bytes": [
+          139,
+          216
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          120,
+          0
+        ],
+        "reference": "local:255"
+      },
+      {
+        "bytes": [
+          73,
+          131,
+          201,
+          255
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          69,
+          51,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          85,
+          216
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          207
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?append@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@AEBV12@_K1@Z"
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          69,
+          216
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          131,
+          125,
+          240,
+          8
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          15,
+          67,
+          69,
+          216
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          69,
+          51,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          76,
+          137,
+          69,
+          232
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          255,
+          198
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          85,
+          208
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:135"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          77,
+          56
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          68,
+          139,
+          203
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          76,
+          141,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:??_C@_0FB@HGGKGCFL@mincore?2textinput?2dev?2tsf3chsim@"
+      },
+      {
+        "bytes": [
+          186,
+          95,
+          1,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"
+      },
+      {
+        "bytes": [
+          144
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          69,
+          51,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          178,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          77,
+          216
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?_Tidy@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_N_K@Z"
+      },
+      {
+        "bytes": [
+          139,
+          195
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:333"
+      },
+      {
+        "bytes": [
+          69,
+          59,
+          108,
+          36,
+          16
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          117,
+          0
+        ],
+        "reference": "local:309"
+      },
+      {
+        "bytes": [
+          68,
+          139,
+          119,
+          16
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          77,
+          133,
+          255
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:317"
+      },
+      {
+        "bytes": [
+          69,
+          137,
+          55
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          69,
+          51,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          178,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          77,
+          216
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?_Tidy@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_N_K@Z"
+      },
+      {
+        "bytes": [
+          51,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          77,
+          248
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          51,
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:__security_check_cookie"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          156,
+          36,
+          176,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          131,
+          196,
+          96
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          65,
+          95
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          65,
+          94
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          65,
+          93
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          65,
+          92
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          95
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          94
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          93
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          195
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      }
+    ],
+    "?InitiateConversionMode@InputScopeMode@ChxIME@@QEAAJ_N00@Z": [
+      {
+        "bytes": [
+          72,
+          137,
+          92,
+          36,
+          8
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          137,
+          116,
+          36,
+          24
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          87
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          131,
+          236,
+          32
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          65,
+          138,
+          241
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          217
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          132,
+          210
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          117,
+          0
+        ],
+        "reference": "local:34"
+      },
+      {
+        "bytes": [
+          69,
+          132,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          132,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:425"
+      },
+      {
+        "bytes": [
+          69,
+          132,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:97"
+      },
+      {
+        "bytes": [
+          139,
+          73,
+          8
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          131,
+          233,
+          31
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:77"
+      },
+      {
+        "bytes": [
+          131,
+          233,
+          32
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:77"
+      },
+      {
+        "bytes": [
+          131,
+          233,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:77"
+      },
+      {
+        "bytes": [
+          131,
+          233,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:77"
+      },
+      {
+        "bytes": [
+          131,
+          249,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:77"
+      },
+      {
+        "bytes": [
+          184,
+          1,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          64,
+          50,
+          255
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:84"
+      },
+      {
+        "bytes": [
+          50,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          191,
+          1,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          64,
+          136,
+          123,
+          16
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          198,
+          67,
+          17,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          233,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:422"
+      },
+      {
+        "bytes": [
+          191,
+          1,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          64,
+          132,
+          246
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          117,
+          0
+        ],
+        "reference": "local:133"
+      },
+      {
+        "bytes": [
+          57,
+          121,
+          8
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          117,
+          0
+        ],
+        "reference": "local:133"
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?IsApplicationBrowser@InputScopeMode@ChxIME@@QEBAJXZ"
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          117,
+          0
+        ],
+        "reference": "local:133"
+      },
+      {
+        "bytes": [
+          102,
+          137,
+          123,
+          16
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          136,
+          67,
+          18
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          233,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:425"
+      },
+      {
+        "bytes": [
+          51,
+          201
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          76,
+          141,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "data:85391734160e14136654e84df9a47b4655c47f5200bb1f59bda92e9d2d230f1e"
+      },
+      {
+        "bytes": [
+          131,
+          249,
+          29
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          115,
+          0
+        ],
+        "reference": "local:181"
+      },
+      {
+        "bytes": [
+          139,
+          67,
+          8
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          65,
+          57,
+          4,
+          200
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:160"
+      },
+      {
+        "bytes": [
+          3,
+          207
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:142"
+      },
+      {
+        "bytes": [
+          65,
+          138,
+          68,
+          200,
+          4
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          136,
+          67,
+          16
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          65,
+          138,
+          68,
+          200,
+          5
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          136,
+          67,
+          17
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          233,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:425"
+      },
+      {
+        "bytes": [
+          64,
+          132,
+          246
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:200"
+      },
+      {
+        "bytes": [
+          102,
+          131,
+          99,
+          16,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          64,
+          136,
+          123,
+          18
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          233,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:425"
+      },
+      {
+        "bytes": [
+          76,
+          141,
+          67,
+          24
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          83,
+          88
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?IsSameApplication@InputScopeMode@ChxIME@@AEBAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@0@Z"
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          117,
+          0
+        ],
+        "reference": "local:278"
+      },
+      {
+        "bytes": [
+          139,
+          83,
+          12
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          129,
+          250,
+          0,
+          128,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:278"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          203
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?SetConversionMode@InputScopeMode@ChxIME@@QEAAJK@Z"
+      },
+      {
+        "bytes": [
+          139,
+          216
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          137,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:425"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          76,
+          36,
+          40
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          76,
+          141,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:??_C@_0FD@PEIAODBE@mincore?2textinput?2dev?2tsf3chsim@"
+      },
+      {
+        "bytes": [
+          68,
+          139,
+          200
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          186,
+          228,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"
+      },
+      {
+        "bytes": [
+          139,
+          195
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          233,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:427"
+      },
+      {
+        "bytes": [
+          128,
+          123,
+          19,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:321"
+      },
+      {
+        "bytes": [
+          64,
+          136,
+          123,
+          16
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          84,
+          36,
+          56
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          198,
+          68,
+          36,
+          56,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          185,
+          25,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?GetImeSetting@ImeSettingHelper@@YAJW4ChxImeSettingId@@PEA_N@Z"
+      },
+      {
+        "bytes": [
+          139,
+          248
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          121,
+          0
+        ],
+        "reference": "local:370"
+      },
+      {
+        "bytes": [
+          186,
+          0,
+          1,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:346"
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          83,
+          16
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          185,
+          13,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?GetImeSetting@ImeSettingHelper@@YAJW4ChxImeSettingId@@PEA_N@Z"
+      },
+      {
+        "bytes": [
+          139,
+          248
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          121,
+          0
+        ],
+        "reference": "local:288"
+      },
+      {
+        "bytes": [
+          186,
+          250,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          76,
+          36,
+          40
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          76,
+          141,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:??_C@_0FD@PEIAODBE@mincore?2textinput?2dev?2tsf3chsim@"
+      },
+      {
+        "bytes": [
+          68,
+          139,
+          207
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"
+      },
+      {
+        "bytes": [
+          139,
+          199
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:427"
+      },
+      {
+        "bytes": [
+          128,
+          124,
+          36,
+          56,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          84,
+          36,
+          56
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          185,
+          26,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          198,
+          68,
+          36,
+          56,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          148,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          136,
+          67,
+          17
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?GetImeSetting@ImeSettingHelper@@YAJW4ChxImeSettingId@@PEA_N@Z"
+      },
+      {
+        "bytes": [
+          139,
+          248
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          121,
+          0
+        ],
+        "reference": "local:414"
+      },
+      {
+        "bytes": [
+          186,
+          7,
+          1,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:346"
+      },
+      {
+        "bytes": [
+          128,
+          124,
+          36,
+          56,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          148,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          136,
+          67,
+          18
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          51,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          92,
+          36,
+          48
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          116,
+          36,
+          64
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          131,
+          196,
+          32
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          95
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          195
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      }
+    ],
+    "?InsertSymbol@CompositionEditorPinyin@ChxIME@@UEAAJPEBUSTRING_KEY_EVENT@2@@Z": [
+      {
+        "bytes": [
+          72,
+          137,
+          92,
+          36,
+          8
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          87
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          131,
+          236,
+          32
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          128,
+          121,
+          121,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          185,
+          136,
+          254,
+          255,
+          255
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          218
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          117,
+          0
+        ],
+        "reference": "local:40"
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?IsInsertingSlashSymbol@CompositionEditorBase@ChxIME@@IEBA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z"
+      },
+      {
+        "bytes": [
+          132,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          117,
+          0
+        ],
+        "reference": "local:40"
+      },
+      {
+        "bytes": [
+          69,
+          50,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:43"
+      },
+      {
+        "bytes": [
+          65,
+          176,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          211
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          207
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?InsertSymbolWorker@CompositionEditorBase@ChxIME@@IEAAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N@Z"
+      },
+      {
+        "bytes": [
+          139,
+          216
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          121,
+          0
+        ],
+        "reference": "local:89"
+      },
+      {
+        "bytes": [
+          186,
+          234,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          76,
+          36,
+          40
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          76,
+          141,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:??_C@_0FM@PADEAJKG@mincore?2textinput?2dev?2tsf3chsim@"
+      },
+      {
+        "bytes": [
+          68,
+          139,
+          203
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"
+      },
+      {
+        "bytes": [
+          139,
+          195
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:112"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          207
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?FlushProductString@CompositionEditorBase@ChxIME@@IEAAJXZ"
+      },
+      {
+        "bytes": [
+          139,
+          216
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          121,
+          0
+        ],
+        "reference": "local:110"
+      },
+      {
+        "bytes": [
+          186,
+          235,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:65"
+      },
+      {
+        "bytes": [
+          51,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          92,
+          36,
+          48
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          131,
+          196,
+          32
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          95
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          195
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      }
+    ],
+    "?InsertSymbolWorker@CompositionEditorBase@ChxIME@@IEAAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N@Z": [
+      {
+        "bytes": [
+          72,
+          137,
+          92,
+          36,
+          24
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          85
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          86
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          87
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          131,
+          236,
+          96
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:__security_cookie"
+      },
+      {
+        "bytes": [
+          72,
+          51,
+          196
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          137,
+          68,
+          36,
+          80
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          65,
+          138,
+          240
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          250
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          217
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?IsCompositionDetermined@CompositionEditorBase@ChxIME@@IEBAJXZ"
+      },
+      {
+        "bytes": [
+          51,
+          237
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          133,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:306"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          75,
+          8
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          128,
+          16,
+          2,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:_guard_dispatch_icall$thunk"
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:130"
+      },
+      {
+        "bytes": [
+          65,
+          176,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          215
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          203
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?InsertDirectWorker@CompositionEditorBase@ChxIME@@IEAAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N@Z"
+      },
+      {
+        "bytes": [
+          139,
+          216
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          137,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:306"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          76,
+          36,
+          120
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          68,
+          139,
+          200
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          76,
+          141,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:??_C@_0FK@JIHNHJGM@mincore?2textinput?2dev?2tsf3chsim@"
+      },
+      {
+        "bytes": [
+          186,
+          75,
+          1,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"
+      },
+      {
+        "bytes": [
+          139,
+          195
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          233,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:308"
+      },
+      {
+        "bytes": [
+          72,
+          199,
+          68,
+          36,
+          72,
+          7,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          137,
+          108,
+          36,
+          64
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          102,
+          137,
+          108,
+          36,
+          48
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          75,
+          16
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          64,
+          120
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:_guard_dispatch_icall$thunk"
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          139,
+          56,
+          1,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:184"
+      },
+      {
+        "bytes": [
+          64,
+          132,
+          246
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          64,
+          138,
+          197
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:186"
+      },
+      {
+        "bytes": [
+          176,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          136,
+          68,
+          36,
+          40
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          137,
+          108,
+          36,
+          32
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          76,
+          141,
+          76,
+          36,
+          48
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          69,
+          51,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          215
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?GetConversionModeCompliantSymbolString@SymbolPicker@ChxIME@@QEAAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@IPEAV34@PEAI_N@Z"
+      },
+      {
+        "bytes": [
+          139,
+          248
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          121,
+          0
+        ],
+        "reference": "local:224"
+      },
+      {
+        "bytes": [
+          186,
+          70,
+          1,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:251"
+      },
+      {
+        "bytes": [
+          69,
+          51,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          84,
+          36,
+          48
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          203
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?InsertDirectWorker@CompositionEditorBase@ChxIME@@IEAAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@_N@Z"
+      },
+      {
+        "bytes": [
+          139,
+          248
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          121,
+          0
+        ],
+        "reference": "local:291"
+      },
+      {
+        "bytes": [
+          186,
+          71,
+          1,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          68,
+          139,
+          200
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          76,
+          141,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:??_C@_0FK@JIHNHJGM@mincore?2textinput?2dev?2tsf3chsim@"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          76,
+          36,
+          120
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"
+      },
+      {
+        "bytes": [
+          144
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          69,
+          51,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          178,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          76,
+          36,
+          48
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?_Tidy@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_N_K@Z"
+      },
+      {
+        "bytes": [
+          139,
+          199
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:308"
+      },
+      {
+        "bytes": [
+          69,
+          51,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          178,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          76,
+          36,
+          48
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?_Tidy@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_N_K@Z"
+      },
+      {
+        "bytes": [
+          51,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          76,
+          36,
+          80
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          51,
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:__security_check_cookie"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          156,
+          36,
+          144,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          131,
+          196,
+          96
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          95
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          94
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          93
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          195
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      }
+    ],
+    "?IsChinesePunctuation@ProcessorContext@ChxIME@@UEBAJXZ": [
+      {
+        "bytes": [
+          51,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          56,
+          65,
+          50
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          148,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          195
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      }
+    ],
+    "?IsInsertingSlashSymbol@CompositionEditorBase@ChxIME@@IEBA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z": [
+      {
+        "bytes": [
+          72,
+          131,
+          236,
+          40
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          202
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          21,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:??_C@_13CGOKJPIL@?$AA?1@"
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?compare@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEBAHPEBG@Z"
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          148,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          131,
+          196,
+          40
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          195
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      }
+    ],
+    "?OnFocusChanged@CompositionEditorPinyin@ChxIME@@UEAAJH@Z": [
+      {
+        "bytes": [
+          72,
+          137,
+          92,
+          36,
+          8
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          137,
+          108,
+          36,
+          24
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          137,
+          116,
+          36,
+          32
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          87
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          131,
+          236,
+          32
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          217
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          133,
+          210
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          132,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:263"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          73,
+          184
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          64,
+          40
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:_guard_dispatch_icall$thunk"
+      },
+      {
+        "bytes": [
+          191,
+          1,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          59,
+          199
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          132,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:444"
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          84,
+          36,
+          56
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          198,
+          68,
+          36,
+          56,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          139,
+          207
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?GetImeSetting@ImeSettingHelper@@YAJW4ChxImeSettingId@@PEA_N@Z"
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          136,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:414"
+      },
+      {
+        "bytes": [
+          128,
+          124,
+          36,
+          56,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          133,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:378"
+      },
+      {
+        "bytes": [
+          64,
+          50,
+          246
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          64,
+          56,
+          115,
+          37
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          133,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:297"
+      },
+      {
+        "bytes": [
+          185,
+          27,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?IsUserSettingOn@ProcessorContext@ChxIME@@SAJW4ChxImeSettingId@@@Z"
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          117,
+          0
+        ],
+        "reference": "local:174"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          139,
+          152,
+          254,
+          255,
+          255
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          128,
+          216,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:_guard_dispatch_icall$thunk"
+      },
+      {
+        "bytes": [
+          59,
+          199
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          117,
+          0
+        ],
+        "reference": "local:174"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          75,
+          104
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          133,
+          201
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:177"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          64,
+          72
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:_guard_dispatch_icall$thunk"
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:177"
+      },
+      {
+        "bytes": [
+          64,
+          50,
+          255
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          64,
+          136,
+          123,
+          65
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?IsDoublePinyinSemicolonUsed@ChxIME@@YAJXZ"
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          83,
+          121
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          185,
+          26,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          148,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          136,
+          67,
+          39
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?GetImeSetting@ImeSettingHelper@@YAJW4ChxImeSettingId@@PEA_N@Z"
+      },
+      {
+        "bytes": [
+          139,
+          216
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          121,
+          0
+        ],
+        "reference": "local:293"
+      },
+      {
+        "bytes": [
+          186,
+          191,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          76,
+          36,
+          40
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          76,
+          141,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:??_C@_0FM@PADEAJKG@mincore?2textinput?2dev?2tsf3chsim@"
+      },
+      {
+        "bytes": [
+          68,
+          139,
+          203
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"
+      },
+      {
+        "bytes": [
+          139,
+          195
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          92,
+          36,
+          48
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          108,
+          36,
+          64
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          116,
+          36,
+          72
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          131,
+          196,
+          32
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          95
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          195
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          137,
+          152,
+          254,
+          255,
+          255
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          51,
+          210
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          128,
+          112,
+          2,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:_guard_dispatch_icall$thunk"
+      },
+      {
+        "bytes": [
+          139,
+          216
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          120,
+          0
+        ],
+        "reference": "local:404"
+      },
+      {
+        "bytes": [
+          51,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:241"
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          139,
+          136,
+          254,
+          255,
+          255
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          64,
+          136,
+          115,
+          37
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?IsCompositionDetermined@CompositionEditorBase@ChxIME@@IEBAJXZ"
+      },
+      {
+        "bytes": [
+          59,
+          199
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          133,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:109"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          3
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          203
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          64,
+          64
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:_guard_dispatch_icall$thunk"
+      },
+      {
+        "bytes": [
+          139,
+          240
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          137,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:109"
+      },
+      {
+        "bytes": [
+          186,
+          183,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          76,
+          36,
+          40
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          76,
+          141,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:??_C@_0FM@PADEAJKG@mincore?2textinput?2dev?2tsf3chsim@"
+      },
+      {
+        "bytes": [
+          68,
+          139,
+          206
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"
+      },
+      {
+        "bytes": [
+          139,
+          198
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          233,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:241"
+      },
+      {
+        "bytes": [
+          185,
+          7,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          64,
+          138,
+          247
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?IsUserSettingOn@ProcessorContext@ChxIME@@SAJW4ChxImeSettingId@@@Z"
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          148,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          136,
+          67,
+          38
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          233,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:99"
+      },
+      {
+        "bytes": [
+          186,
+          196,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          233,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:219"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          76,
+          36,
+          40
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          76,
+          141,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:??_C@_0FF@FJOOIAD@mincore?2textinput?2dev?2tsf3chsim@"
+      },
+      {
+        "bytes": [
+          68,
+          139,
+          200
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          186,
+          42,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"
+      },
+      {
+        "bytes": [
+          233,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:96"
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          171,
+          136,
+          254,
+          255,
+          255
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          205
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?RemoveAllWorker@CompositionEditorBase@ChxIME@@IEAAJXZ"
+      },
+      {
+        "bytes": [
+          139,
+          240
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          121,
+          0
+        ],
+        "reference": "local:472"
+      },
+      {
+        "bytes": [
+          186,
+          166,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:351"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          205
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?FlushProductString@CompositionEditorBase@ChxIME@@IEAAJXZ"
+      },
+      {
+        "bytes": [
+          139,
+          240
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          137,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:60"
+      },
+      {
+        "bytes": [
+          186,
+          167,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          233,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:351"
+      }
+    ],
+    "?OnImeSwitching@CompositionEditorPinyin@ChxIME@@UEAAJH@Z": [
+      {
+        "bytes": [
+          72,
+          137,
+          92,
+          36,
+          8
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          87
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          131,
+          236,
+          32
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          217
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          133,
+          210
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          132,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:189"
+      },
+      {
+        "bytes": [
+          191,
+          1,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          139,
+          207
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?IsUserSettingOn@ProcessorContext@ChxIME@@SAJW4ChxImeSettingId@@@Z"
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          141,
+          79,
+          6
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          148,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          136,
+          67,
+          37
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?IsUserSettingOn@ProcessorContext@ChxIME@@SAJW4ChxImeSettingId@@@Z"
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          141,
+          79,
+          26
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          148,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          136,
+          67,
+          38
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?IsUserSettingOn@ProcessorContext@ChxIME@@SAJW4ChxImeSettingId@@@Z"
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          117,
+          0
+        ],
+        "reference": "local:120"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          139,
+          152,
+          254,
+          255,
+          255
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          128,
+          216,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:_guard_dispatch_icall$thunk"
+      },
+      {
+        "bytes": [
+          59,
+          199
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          117,
+          0
+        ],
+        "reference": "local:120"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          75,
+          104
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          133,
+          201
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:123"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          64,
+          72
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:_guard_dispatch_icall$thunk"
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:123"
+      },
+      {
+        "bytes": [
+          64,
+          50,
+          255
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          64,
+          136,
+          123,
+          65
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?IsDoublePinyinSemicolonUsed@ChxIME@@YAJXZ"
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          148,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          136,
+          67,
+          39
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          141,
+          83,
+          121
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          185,
+          26,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?GetImeSetting@ImeSettingHelper@@YAJW4ChxImeSettingId@@PEA_N@Z"
+      },
+      {
+        "bytes": [
+          139,
+          216
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          121,
+          0
+        ],
+        "reference": "local:282"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          76,
+          36,
+          40
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          76,
+          141,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:??_C@_0FM@PADEAJKG@mincore?2textinput?2dev?2tsf3chsim@"
+      },
+      {
+        "bytes": [
+          68,
+          139,
+          200
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          186,
+          155,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"
+      },
+      {
+        "bytes": [
+          139,
+          195
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:284"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          186,
+          7,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          64,
+          72
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:_guard_dispatch_icall$thunk"
+      },
+      {
+        "bytes": [
+          139,
+          248
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          121,
+          0
+        ],
+        "reference": "local:241"
+      },
+      {
+        "bytes": [
+          186,
+          149,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          76,
+          36,
+          40
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          76,
+          141,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:??_C@_0FM@PADEAJKG@mincore?2textinput?2dev?2tsf3chsim@"
+      },
+      {
+        "bytes": [
+          68,
+          139,
+          207
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"
+      },
+      {
+        "bytes": [
+          139,
+          199
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:284"
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          139,
+          152,
+          254,
+          255,
+          255
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          51,
+          210
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          128,
+          112,
+          2,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:_guard_dispatch_icall$thunk"
+      },
+      {
+        "bytes": [
+          139,
+          248
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          133,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          137,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "local:140"
+      },
+      {
+        "bytes": [
+          186,
+          152,
+          0,
+          0,
+          0
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:217"
+      },
+      {
+        "bytes": [
+          51,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          139,
+          92,
+          36,
+          48
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          131,
+          196,
+          32
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          95
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          195
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      }
+    ],
+    "?ToggleInputMode@ProcessorContext@ChxIME@@UEAAJK@Z": [
+      {
+        "bytes": [
+          72,
+          131,
+          236,
+          40
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          76,
+          139,
+          201
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          68,
+          139,
+          194
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          131,
+          193,
+          32
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?IsEnglishMode@InputScopeMode@ChxIME@@QEBAJXZ"
+      },
+      {
+        "bytes": [
+          68,
+          139,
+          208
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          232,
+          0,
+          0,
+          0,
+          0
+        ],
+        "reference": "symbol:?IsFullShape@InputScopeMode@ChxIME@@QEBAJXZ"
+      },
+      {
+        "bytes": [
+          65,
+          139,
+          208
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          139,
+          200
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          131,
+          234,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:93"
+      },
+      {
+        "bytes": [
+          131,
+          234,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:82"
+      },
+      {
+        "bytes": [
+          51,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          131,
+          250,
+          2
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:69"
+      },
+      {
+        "bytes": [
+          65,
+          131,
+          232,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:99"
+      },
+      {
+        "bytes": [
+          65,
+          131,
+          232,
+          1
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:87"
+      },
+      {
+        "bytes": [
+          65,
+          131,
+          248,
+          2
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          116,
+          0
+        ],
+        "reference": "local:76"
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:103"
+      },
+      {
+        "bytes": [
+          65,
+          56,
+          65,
+          50
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          148,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          65,
+          136,
+          65,
+          50
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:103"
+      },
+      {
+        "bytes": [
+          133,
+          201
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          149,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          65,
+          136,
+          65,
+          49
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          235,
+          0
+        ],
+        "reference": "local:103"
+      },
+      {
+        "bytes": [
+          69,
+          133,
+          210
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          15,
+          149,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          65,
+          136,
+          65,
+          48
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          51,
+          192
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          72,
+          131,
+          196,
+          40
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          195
+        ],
+        "reference": ""
+      },
+      {
+        "bytes": [
+          204
+        ],
+        "reference": ""
+      }
+    ]
+  },
+  "patch_instruction": 6
+}

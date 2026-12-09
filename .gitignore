@@ -1,0 +1,18 @@
+# Build and distribution output
+/target/
+/dist/
+/release/
+
+# Local IDE settings
+/.idea/
+
+# Deployment backups and downloaded binaries/symbols
+puncfix-backup/
+*.exe
+*.dll
+*.pdb
+*.download
+
+# Python test cache
+__pycache__/
+*.pyc

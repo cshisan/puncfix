@@ -1,0 +1,21 @@
+#pragma code_page(65001)
+#include <windows.h>
+
+101 DIALOGEX 0, 0, 430, 305
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_MINIMIZEBOX
+CAPTION "Puncfix · 微软拼音标点修复"
+FONT 10, "Microsoft YaHei UI"
+BEGIN
+    LTEXT "微软拼音标点修复", -1, 16, 14, 398, 16
+    LTEXT "默认使用英文标点，同时允许 Ctrl + . 切换中英文标点。", -1, 16, 36, 398, 16
+    LTEXT "直接修改系统文件 · 无后台程序 · 无自动重打补丁", -1, 16, 56, 398, 14
+    LTEXT "正在检查系统文件…", 110, 16, 84, 398, 16
+    LTEXT "", 111, 16, 104, 398, 30
+    PUSHBUTTON "部署(&D)", 1010, 16, 143, 106, 27, WS_TABSTOP
+    PUSHBUTTON "卸载 / 恢复原版(&U)", 1011, 132, 143, 144, 27, WS_TABSTOP
+    PUSHBUTTON "刷新状态(&R)", 1012, 286, 143, 128, 27, WS_TABSTOP
+    LTEXT "操作结果", -1, 16, 184, 398, 12
+    EDITTEXT 112, 16, 200, 398, 58, ES_MULTILINE | ES_AUTOVSCROLL | ES_READONLY | WS_VSCROLL | WS_TABSTOP
+    LTEXT "首次部署需下载匹配符号；更新覆盖后需手动部署。", -1, 16, 271, 398, 14
+    LTEXT "操作后需重启。测试版：尚未完成实际输入验证。", -1, 16, 287, 398, 12
+END
