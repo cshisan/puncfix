@@ -1,0 +1,3 @@
+[target.x86_64-pc-windows-msvc]
+# Keep the portable EXE usable without the Visual C++ Redistributable.
+rustflags = ["-C", "target-feature=+crt-static"]
